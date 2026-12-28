@@ -1,8 +1,8 @@
 # Code Evaluation Report
 
 This document summarizes the code-generation evaluation pipeline in the
-`code-evaluation-pipeline/` directory.  
-It describes **what is measured**, **why these metrics matter**, and **how to reproduce results**.
+`02-code-evaluation-pipeline/` directory.
+It describes what the evaluator measures and how to reproduce the results using the bundled solution fixtures.
 
 This type of analysis mirrors real workflows for **Data Scientists working on AI coding assistants** such as OpenAI Codex, GitHub Copilot, or Cursor.
 
@@ -10,7 +10,7 @@ This type of analysis mirrors real workflows for **Data Scientists working on AI
 
 ## 🎯 Purpose of This Evaluation
 
-The evaluation pipeline is designed to measure how well an AI code model performs on small programming tasks.
+The pipeline measures correctness and edit distance on small programming tasks. The published examples use scripted fixtures.
 
 We assess:
 
@@ -28,7 +28,10 @@ These metrics are widely used in LLM code-generation research and internal Codex
 | Task ID         | Description                                  | Entry Point        |
 |-----------------|----------------------------------------------|--------------------|
 | `fizzbuzz`      | Print numbers 1..n with Fizz/Buzz rules      | `fizzbuzz()`       |
-| `is_palindrome` | Check if a string is a palindrome            | `is_palindrome()`  |
+| `is_palindrome` | Check if a string is a palindrome | `is_palindrome()` |
+| `binary_search` | Find a target in a sorted list | `binary_search()` |
+| `reverse_linked_list` | Reverse a linked list | `reverse_linked_list()` |
+| `validate_email` | Check email format | `validate_email()` |
 
 Each task includes:
 
@@ -156,8 +159,8 @@ python app.py evaluate
 
 Results are stored in:
 ```bash
-code-evaluation-pipeline/code_solutions/
-code-evaluation-pipeline/code_eval_results.json
+02-code-evaluation-pipeline/code_solutions/
+02-code-evaluation-pipeline/code_eval_results.json
 dashboard/
 ```
 

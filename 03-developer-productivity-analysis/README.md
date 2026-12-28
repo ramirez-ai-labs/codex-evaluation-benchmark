@@ -5,7 +5,7 @@ Analyzes AI coding telemetry to answer: Do developers accept suggestions? How mu
 ## Prerequisites
 - Telemetry CSV from the simulation step (`../01-developer-telemetry-simulation/telemetry_events.csv`).
 - Python 3 with repo dependencies installed (`pip install -r requirements.txt`).
-- Note: scripts currently look for `../developer-telemetry-simulation/telemetry_events.csv`. If you’ve renamed the folder, either copy the CSV there or update the default path in each script.
+- From the repo root, run `python app.py simulate` to regenerate the synthetic CSV at that path.
 
 ## Quick Start (common runs)
 From the repo root:
