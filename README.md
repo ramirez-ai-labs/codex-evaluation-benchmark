@@ -1,7 +1,7 @@
 # LLM Developer Tools Evaluation Framework  
 A complete, end-to-end pipeline for analyzing developer telemetry, evaluating LLM code generation quality, running causal inference, and measuring developer productivity metrics.
 
-This repository demonstrates real-world applied AI evaluation workflows used in measuring code generation model performance and developer impact.
+This repo demonstrates coding-assistant evaluation workflows with synthetic developer telemetry and five bundled Python solution fixtures. The generator writes scripted solutions, and the evaluator runs correctness checks and edit-distance scoring over them.
 
 ---
 
@@ -10,16 +10,16 @@ This repository demonstrates real-world applied AI evaluation workflows used in 
 This repo is designed for **three audiences**, each with a guided path:
 
 ### 👶 Beginners / Recruiters → Start here  
-**👉 `/docs/01_QUICK_START.md`**  
+**[Quick start](docs/01_QUICK_START.md)**
 Run the project in 5 minutes — no ML background required.
 
 ### 🛠️ Learners / Students → Understand the system  
-**👉 `/docs/02_DEVELOPER_ANALYTICS_GUIDE.md`**  
+**[Developer analytics guide](docs/02_DEVELOPER_ANALYTICS_GUIDE.md)**
 Step-by-step walkthrough of telemetry, evaluation, models, and dashboards.
 
 ### 🧠 Senior Reviewers / Hiring Managers → Deep technical reasoning  
-**👉 `/docs/04_SHOWCASE_SUMMARY.md`**  
-**👉 `/docs/05_METHODOLOGY.md`**
+**[Showcase summary](docs/04_SHOWCASE_SUMMARY.md)**
+**[Methodology](docs/05_METHODOLOGY.md)**
 
 ---
 

@@ -6,7 +6,8 @@ A condensed version for those who want to get running fast. For detailed explana
 
 ```bash
 # 1. Navigate to repository
-cd openai-codex-ds-showcase
+git clone https://github.com/ramirez-ai-labs/codex-evaluation-benchmark.git
+cd codex-evaluation-benchmark
 
 # 2. Create virtual environment
 python -m venv .venv
@@ -23,14 +24,14 @@ pip install -r requirements.txt
 
 ## 📋 Step-by-Step Exploration
 
-Run these commands **in order** to understand each component:
+Run these commands **in order** to understand each component. Telemetry and code solutions are fixtures. If you have `OPENAI_API_KEY` set, unset it before the code generation step to use the built-in solutions.
 
 ### Step 1: Generate Data
 ```bash
 python app.py simulate
 ```
 **What it does:** Creates fake developer telemetry data  
-**Output:** `developer-telemetry-simulation/telemetry_events.csv`  
+**Output:** `01-developer-telemetry-simulation/telemetry_events.csv`
 **Time:** ~5 seconds
 
 ---
@@ -80,7 +81,7 @@ python app.py causal
 python app.py generate
 ```
 **What it does:** Generates code solutions for coding tasks  
-**Output:** `code-evaluation-pipeline/code_solutions/*.py`  
+**Output:** `02-code-evaluation-pipeline/code_solutions/*.py`
 **Time:** ~2 seconds
 
 ---
@@ -90,7 +91,7 @@ python app.py generate
 python app.py evaluate
 ```
 **What it does:** Tests if generated code works correctly  
-**Output:** `code-evaluation-pipeline/code_eval_results.json`  
+**Output:** `02-code-evaluation-pipeline/code_eval_results.json`
 **Time:** ~3 seconds
 
 ---
@@ -149,17 +150,17 @@ flowchart TD
 After running the pipeline, check these files:
 
 1. **Data:**
-   - `developer-telemetry-simulation/telemetry_events.csv` - The raw data
+   - `01-developer-telemetry-simulation/telemetry_events.csv` - The raw data
 
 2. **Results:**
-   - `code-evaluation-pipeline/code_eval_results.json` - Code test results
-   - `developer-productivity-analysis/telemetry.db` - SQL database
+   - `02-code-evaluation-pipeline/code_eval_results.json` - Code test results
+   - `03-developer-productivity-analysis/telemetry.db` - SQL database
 
 3. **Code:**
-   - `code-evaluation-pipeline/code_solutions/*.py` - Generated code
+   - `02-code-evaluation-pipeline/code_solutions/*.py` - Generated code
 
 4. **Documentation:**
-   - `GETTING_STARTED.md` - Detailed beginner's guide
+   - [Developer analytics guide](02_DEVELOPER_ANALYTICS_GUIDE.md)
    - `METHODOLOGY.md` - Deep dive into methods
    - `SHOWCASE_SUMMARY.md` - Role alignment
 

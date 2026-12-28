@@ -34,7 +34,7 @@ Each Python file handles *one* responsibility.
 
 **What it does:**
 - Loads a list of programming tasks
-- Asks a model (or a mock fallback) to generate Python solutions
+- Writes scripted Python solutions for the bundled tasks. Run with `OPENAI_API_KEY` unset to use this fixture path.
 - Saves each solution to disk
 
 **Why it exists:**
