@@ -13,8 +13,8 @@ This document outlines the key technical components and capabilities demonstrate
 - Methodology document showing product-first thinking
 
 **Files:**
-- `developer-telemetry-simulation/telemetry_schema.md`
-- `developer-productivity-analysis/sql_queries.sql` (segmentation queries)
+- `01-developer-telemetry-simulation/telemetry_schema.md`
+- `03-developer-productivity-analysis/sql_queries.sql` (segmentation queries)
 - `dashboard/app.py` (self-service dashboard)
 - `METHODOLOGY.md` (product metrics section)
 
@@ -30,7 +30,7 @@ This document outlines the key technical components and capabilities demonstrate
 - Clear recommendations based on results
 
 **Files:**
-- `developer-productivity-analysis/ab_testing_framework.py`
+- `03-developer-productivity-analysis/ab_testing_framework.py`
 - `dashboard/app.py` (Model Comparison page)
 - `METHODOLOGY.md` (Experiment Design section)
 
@@ -53,9 +53,9 @@ Recommendation: ✅ Rollout v2
 
 **Files:**
 - `METHODOLOGY.md` (Developer Productivity Metrics section)
-- `developer-productivity-analysis/sql_queries.sql`
+- `03-developer-productivity-analysis/sql_queries.sql`
 - `dashboard/app.py` (Telemetry Analysis page)
-- `code-evaluation-pipeline/evaluation_report.md`
+- `02-code-evaluation-pipeline/evaluation_report.md`
 
 **Metrics Defined:**
 1. Suggestion acceptance rate
@@ -99,10 +99,10 @@ Recommendation: ✅ Rollout v2
 - SQL queries for error analysis
 
 **Files:**
-- `code-evaluation-pipeline/run_tests.py` (failure classification)
+- `02-code-evaluation-pipeline/run_tests.py` (failure classification)
 - `dashboard/app.py` (Failure Diagnostics page)
-- `developer-productivity-analysis/sql_queries.sql` (error analysis queries)
-- `code-evaluation-pipeline/evaluation_report.md` (failure mode documentation)
+- `03-developer-productivity-analysis/sql_queries.sql` (error analysis queries)
+- `02-code-evaluation-pipeline/evaluation_report.md` (failure mode documentation)
 
 ---
 
@@ -132,8 +132,8 @@ Recommendation: ✅ Rollout v2
 - Clean, maintainable code structure
 
 **Files:**
-- `developer-productivity-analysis/sql_queries.sql` (20+ queries)
-- `developer-productivity-analysis/run_sql_analysis.py`
+- `03-developer-productivity-analysis/sql_queries.sql` (20+ queries)
+- `03-developer-productivity-analysis/run_sql_analysis.py`
 - All Python analysis scripts
 
 ---
@@ -154,8 +154,8 @@ Recommendation: ✅ Rollout v2
 - Bootstrap confidence intervals
 
 **Files:**
-- `developer-productivity-analysis/ab_testing_framework.py`
-- `developer-productivity-analysis/causal_inference.py`
+- `03-developer-productivity-analysis/ab_testing_framework.py`
+- `03-developer-productivity-analysis/causal_inference.py`
 - `METHODOLOGY.md` (Causal Inference section)
 
 ---
@@ -201,7 +201,7 @@ Recommendation: ✅ Rollout v2
 - Clean, maintainable Python code
 
 **Files:**
-- `code-evaluation-pipeline/` (complete evaluation system)
+- `02-code-evaluation-pipeline/` (complete evaluation system)
 - All Python scripts showing programming ability
 
 ---
@@ -216,8 +216,8 @@ Recommendation: ✅ Rollout v2
 - Latency and performance metrics
 
 **Files:**
-- `developer-telemetry-simulation/telemetry_schema.md`
-- `developer-telemetry-simulation/simulate_telemetry.py`
+- `01-developer-telemetry-simulation/telemetry_schema.md`
+- `01-developer-telemetry-simulation/simulate_telemetry.py`
 - All analysis scripts using telemetry data
 
 ---
@@ -236,9 +236,9 @@ Recommendation: ✅ Rollout v2
 - **Feature Extraction**: NLP-based code feature extraction
 
 **Files:**
-- `code-evaluation-pipeline/` (complete evaluation system)
-- `code-evaluation-pipeline/evaluation_report.md`
-- `developer-productivity-analysis/nlp_analysis.py` (NLP techniques)
+- `02-code-evaluation-pipeline/` (complete evaluation system)
+- `02-code-evaluation-pipeline/evaluation_report.md`
+- `03-developer-productivity-analysis/nlp_analysis.py` (NLP techniques)
 - `NLP_SKILLS.md` (NLP methodology documentation)
 - `dashboard/app.py` (code evaluation visualization)
 
@@ -254,18 +254,18 @@ Recommendation: ✅ Rollout v2
 ## Repository Structure Highlights
 
 ```
-openai-codex-ds-showcase/
+codex-evaluation-benchmark/
 ├── app.py                          # Unified launcher (all commands)
 ├── README.md                       # Clear documentation
 ├── METHODOLOGY.md                  # Comprehensive methodology
 ├── SHOWCASE_SUMMARY.md             # This file
 │
-├── developer-telemetry-simulation/
+├── 01-developer-telemetry-simulation/
 │   ├── simulate_telemetry.py       # Synthetic data generation
 │   ├── telemetry_schema.md         # Schema documentation
 │   └── sample_output_head.csv      # Example data
 │
-├── developer-productivity-analysis/
+├── 03-developer-productivity-analysis/
 │   ├── acceptance_rate_model.py    # Logistic regression
 │   ├── sql_queries.sql             # 20+ SQL queries
 │   ├── run_sql_analysis.py         # SQL runner
@@ -273,7 +273,7 @@ openai-codex-ds-showcase/
 │   ├── causal_inference.py         # Causal methods
 │   └── productivity_analysis_template.ipynb
 │
-├── code-evaluation-pipeline/
+├── 02-code-evaluation-pipeline/
 │   ├── tasks/
 │   │   ├── tasks.json              # 5 coding tasks
 │   │   └── reference_solutions.py  # Reference implementations
